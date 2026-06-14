@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "start": "node ratings.js 8080",
+    "start": "node ratings.js",
     "test": "jest"
   },
   "dependencies": {

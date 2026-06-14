@@ -54,10 +54,7 @@ if (process.env.SERVICE_VERSION === 'v2') {
     var password = process.env.MYSQL_DB_PASSWORD
   } else {
     var MongoClient = require('mongodb').MongoClient
-    var options = {
-      useNewUrlParser: true,
-      useUnifiedTopology: true
-    }
+    var options = {}
     if(process.env.MONGO_DB_USERNAME && process.env.MONGO_DB_PASSWORD) {
       options = Object.assign({}, options, {
         auth: {
